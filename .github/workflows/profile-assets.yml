@@ -27,11 +27,11 @@ jobs:
         run: python scripts/update-profile-stats.py
         env:
           GITHUB_TOKEN: ${{ github.token }}
-      - name: Render contribution garden
+      - name: Render contribution grid
         run: python scripts/render-contributions.py
       - name: Commit refreshed artwork
         run: |
-          git add README.md profile-3d-contrib/crimson-village.svg
+          git add README.md profile-3d-contrib/symbiote-grid.svg
           if git diff --cached --quiet; then exit 0; fi
-          git -c user.name='github-actions[bot]' -c user.email='41898282+github-actions[bot]@users.noreply.github.com' commit -m "chore: refresh profile statistics and contribution garden"
+          git -c user.name='github-actions[bot]' -c user.email='41898282+github-actions[bot]@users.noreply.github.com' commit -m "chore: refresh profile statistics and contribution grid"
           git push
