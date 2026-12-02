@@ -11,7 +11,7 @@
 I’m Rashni Thapa Magar, a software developer who enjoys understanding why code works, not just making it run. I build full-stack projects with Python, Flask, Django and React, and I’m currently shaping VELORA, a trust-focused ecommerce platform.
 
 <!-- STATS:START -->
-GitHub statistics refresh automatically each day.
+Public repositories: **18** · Stars: **0** · Forks: **0** · Followers: **2**
 <!-- STATS:END -->
 
 ## The toolkit
